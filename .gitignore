@@ -8,3 +8,4 @@ tests/*.out
 tests/*.err
 tests/gpu_probe.out
 CLUSTER_NOTES.md
+publish_to_github.sh
