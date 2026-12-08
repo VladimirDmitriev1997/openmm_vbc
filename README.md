@@ -66,8 +66,9 @@ Units: with masses of 1 amu, OpenMM's nm, kJ/mol and ps are the reduced units of
   | paper, N = 10000 | 0.893 | 1.811 | 2.806 | 3.615 | 4.602 | 5.967 (annealed) |
 
   (f = 6 at beta = 3 is the kinetically trapped state of the paper; its annealed value is not reached in a 2e5-step run.)
-* GPU: `tests/run_gpu_validation.sh` compares the CUDA or OpenCL platform with the Reference platform on N = 2000 and runs
-  N = 10000 at (f, beta) = (3, 2) and (6, 1) against the Fig. 2 values; results are listed in `tests/VALIDATION.md` as they come in.
+* GPU (`tests/run_gpu_validation.sh`, OpenMM 8.2.0 CUDA on a Tesla P100): CUDA and Reference agree to 3e-8 in energy and 5e-6 in
+  forces on N = 2000; N = 10000 runs of 2e5 steps give <z> = 2.144 at (f, beta) = (3, 2) and 1.867 at (6, 1) against 2.135 and
+  1.871 in Fig. 2 of the paper; about 6000 steps/s. Details and the OpenCL run in `tests/VALIDATION.md`.
 
 ## Limits of this minimal version
 
