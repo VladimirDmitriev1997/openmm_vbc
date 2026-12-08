@@ -28,4 +28,10 @@ About 1300 steps/s per core for N = 100 (CustomGBForce, cutoff 2.0). K/N = 1.46 
 3. Speed: about 6000 steps/s for N = 10000 on the P100 (CustomGBForce, cutoff 2.0).
 
 OpenMM 8.6.1 (conda-forge cuda-version 12.9) fails on this driver with CUDA_ERROR_UNSUPPORTED_PTX_VERSION; its OpenCL platform passes
-`python -m openmm.testInstallation` (Reference vs OpenCL median force difference 6.7e-6). OpenCL run of the same validation: pending.
+`python -m openmm.testInstallation` (Reference vs OpenCL median force difference 6.7e-6). 
+
+## GPU validation, OpenCL platform (job 4452134, 2026-12-09): OpenMM 8.6.1, same Tesla P100
+
+1. N = 2000: OpenCL vs Reference energy 3.0e-8 (relative), forces at most 6.5e-4 kJ/mol/nm (5e-6 of the largest force).
+2. N = 10000, same protocol: <z> = 2.139 at (f, beta) = (3, 2.0) and 1.869 at (6, 1.0) (paper: 2.135 and 1.871).
+3. Speed: about 4900 steps/s for N = 10000 on OpenCL (CUDA with 8.2.0: about 6000).
