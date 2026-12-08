@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+tests/out/
+tests/*.out
+tests/*.err
+tests/gpu_probe.out
+CLUSTER_NOTES.md

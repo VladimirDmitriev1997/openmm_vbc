@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openmm-vbc"
+version = "0.1.0"
+description = "Valency-bounding correction (VBC) for OpenMM: a many-body cap on the number of attractive neighbours, built on CustomGBForce"
+requires-python = ">=3.9"
+dependencies = ["openmm>=8", "numpy"]
+
+[tool.setuptools]
+packages = ["openmm_vbc"]
